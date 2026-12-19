@@ -1,6 +1,10 @@
+import heroEcoCampusImg from '../assets/images/hero_eco_campus_1797653901607.jpg';
+import bambooClassroomImg from '../assets/images/bamboo_classroom_1797653901957.jpg';
+import joyfulLearningImg from '../assets/images/joyful_learning_students_1797653900456.jpg';
+import artCraftStudioImg from '../assets/images/art_craft_studio_1797653900366.jpg';
 import { CampusZone, FeedbackEntry, LearningMethod, MonthlyTrendPoint } from '../types/studio';
 
-export const HERO_IMAGE = '/src/assets/images/hero_eco_campus_1797653901607.jpg';
+export const HERO_IMAGE = heroEcoCampusImg;
 
 export const CAMPUS_ZONES: CampusZone[] = [
   {
@@ -11,7 +15,7 @@ export const CAMPUS_ZONES: CampusZone[] = [
     summary: 'বিদ্যুৎহীন শীতল পরিবেশ তৈরিতে ছিদ্রযুক্ত পোড়ামাটির ইটের দেয়াল ও খোলা বারান্দা।',
     description:
       'শ্রেণিকক্ষের দুই পাশে ছিদ্রযুক্ত ইটের জালি (brick jali) এবং উঁচু বাঁশের চাল থাকায় গরমের সময়ও ভেতরে বাতাস স্বাভাবিকভাবে চলাচল করে। এতে ফ্যান বা কৃত্রিম শীতাতপ যন্ত্র ছাড়াই ঘরের তাপমাত্রা বাইরের তুলনায় উল্লেখযোগ্যভাবে কম থাকে।',
-    image: '/src/assets/images/bamboo_classroom_1797653901957.jpg',
+    image: bambooClassroomImg,
     imageAlt: 'বাঁশের ছাদ ও ছিদ্রযুক্ত ইটের দেয়ালসহ খোলামেলা শ্রেণিকক্ষ',
     caption: 'চিত্র ১ — বাঁশের কাঠামো ও ছিদ্রযুক্ত জালি দেয়ালে প্রাকৃতিক আলো-বাতাসের সমন্বয়।',
     metricValue: '৪.২° সে.',
@@ -31,7 +35,7 @@ export const CAMPUS_ZONES: CampusZone[] = [
     summary: 'ক্যাম্পাসের পুকুর ও ঢালু ছাদ দিয়ে বর্ষার পানি সংরক্ষণ করে সারা বছরের ব্যবহার।',
     description:
       'ক্যাম্পাসের কেন্দ্রস্থলের পুকুরটি কেবল প্রাকৃতিক সৌন্দর্যই বাড়ায় না, বরং আশপাশের বাতাস শীতল রাখে এবং বর্ষার পানি ধরে রাখে। পাশাপাশি ভবনের ঢালু ছাদ থেকে সংগৃহীত পানি পরিশোধন করে বাগান পরিচর্যা ও দৈনন্দিন কাজে ব্যবহার করা হয়।',
-    image: '/src/assets/images/hero_eco_campus_1797653901607.jpg',
+    image: heroEcoCampusImg,
     imageAlt: 'পুকুরের পাড়ে লাল ইট ও বাঁশের তৈরি ফ্রেন্ডশিপ স্কুল ক্যাম্পাস',
     caption: 'চিত্র ২ — জলাধারের প্রতিফলন ও ছায়াঘেরা হাঁটাপথসহ মূল স্কুল প্রাঙ্গণ।',
     metricValue: '৬৮%',
@@ -51,7 +55,7 @@ export const CAMPUS_ZONES: CampusZone[] = [
     summary: 'আমদানি করা প্লাস্টিক ও কংক্রিট এড়িয়ে স্থানীয় মাটি, পাট, কাঠ ও বাঁশের ব্যবহার।',
     description:
       'বিদ্যালয়ের আসবাবপত্র, স্টুডিও তাক ও পাঠদানের উপকরণ স্থানীয় কারিগরদের মাধ্যমে বাঁশ, কাঠ এবং মাটি দিয়ে তৈরি। ফলে রক্ষণাবেক্ষণ সহজ হয়েছে এবং শিক্ষার্থীরা নিজ এলাকার ঐতিহ্যবাহী কারুশিল্প ও পরিবেশবান্ধব জীবনযাপনের সাথে পরিচিত হচ্ছে।',
-    image: '/src/assets/images/art_craft_studio_1797653900366.jpg',
+    image: artCraftStudioImg,
     imageAlt: 'মাটির তৈরি শিল্পকর্ম, জলরঙের ছবি ও পাটের উপকরণে সাজানো স্টুডিও টেবিল',
     caption: 'চিত্র ৩ — স্থানীয় মাটি, পাট ও প্রাকৃতিক আলোয় সমৃদ্ধ সৃজনশীল স্টুডিও।',
     metricValue: '৮২%',
@@ -71,7 +75,7 @@ export const CAMPUS_ZONES: CampusZone[] = [
     summary: 'দিনের পুরোটা সময় কৃত্রিম বাতি ছাড়াই পড়াশোনা করার মতো উজ্জ্বল স্থাপত্য।',
     description:
       'প্রতিটি শ্রেণিকক্ষ এবং ছায়াঘেরা উঠান সূর্যের অবস্থানের সাথে মিলিয়ে তৈরি করা হয়েছে। সরাসরি কড়া রোদ ঠেকিয়ে নরম ও সমান প্রাকৃতিক আলো ভেতরে আসে, ফলে দিনের বেলায় বৈদ্যুতিক বাতির ব্যবহার প্রায় শূন্যে নেমে এসেছে এবং শিশুদের চোখের ওপর চাপ পড়ে না।',
-    image: '/src/assets/images/joyful_learning_students_1797653900456.jpg',
+    image: joyfulLearningImg,
     imageAlt: 'রোদ-ছায়াঘেরা স্কুলের উঠানে শিক্ষিকার সাথে পাতা পর্যবেক্ষণরত শিক্ষার্থীরা',
     caption: 'চিত্র ৪ — খোলা উঠানের নরম প্রাকৃতিক আলোয় দলগত পর্যবেক্ষণ ও পাঠ।',
     metricValue: '৯৪%',
@@ -102,7 +106,7 @@ export const LEARNING_METHODS: LearningMethod[] = [
     engagementTraditional: 54,
     engagementStudio: 93,
     retentionRate: 88,
-    image: '/src/assets/images/joyful_learning_students_1797653900456.jpg',
+    image: joyfulLearningImg,
     imageAlt: 'উঠানে পাতা পর্যবেক্ষণরত শিক্ষার্থীরা',
   },
   {
@@ -121,7 +125,7 @@ export const LEARNING_METHODS: LearningMethod[] = [
     engagementTraditional: 58,
     engagementStudio: 96,
     retentionRate: 91,
-    image: '/src/assets/images/art_craft_studio_1797653900366.jpg',
+    image: artCraftStudioImg,
     imageAlt: 'মৃৎশিল্প ও জলরঙের স্টুডিও কাজ',
   },
   {
@@ -140,7 +144,7 @@ export const LEARNING_METHODS: LearningMethod[] = [
     engagementTraditional: 49,
     engagementStudio: 89,
     retentionRate: 85,
-    image: '/src/assets/images/bamboo_classroom_1797653901957.jpg',
+    image: bambooClassroomImg,
     imageAlt: 'গোল টেবিলে দলগতভাবে পড়াশোনা করছে শিক্ষার্থীরা',
   },
   {
@@ -159,7 +163,7 @@ export const LEARNING_METHODS: LearningMethod[] = [
     engagementTraditional: 52,
     engagementStudio: 92,
     retentionRate: 87,
-    image: '/src/assets/images/hero_eco_campus_1797653901607.jpg',
+    image: heroEcoCampusImg,
     imageAlt: 'বারান্দায় শিক্ষার্থীদের চলাফেরা ও মিলনমেলা',
   },
   {
@@ -178,7 +182,7 @@ export const LEARNING_METHODS: LearningMethod[] = [
     engagementTraditional: 46,
     engagementStudio: 90,
     retentionRate: 89,
-    image: '/src/assets/images/joyful_learning_students_1797653900456.jpg',
+    image: joyfulLearningImg,
     imageAlt: 'বাইরের পরিবেশে বিজ্ঞান অনুসন্ধান',
   },
 ];
