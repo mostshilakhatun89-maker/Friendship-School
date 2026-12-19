@@ -1,0 +1,6 @@
+{
+  "name": "ফ্রেন্ডশিপ স্কুল স্টুডিও",
+  "description": "পরিবেশবান্ধব ক্যাম্পাস, শিক্ষার্থীদের আনন্দময় পড়াশোনার ধরণ এবং শিক্ষকদের ফিডব্যাক বিশ্লেষণের একটি সমীক্ষা ও বিশ্লেষণমূলক প্ল্যাটফর্ম।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
